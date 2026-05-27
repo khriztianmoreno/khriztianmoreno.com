@@ -1,10 +1,6 @@
 "use client";
 
-import type {
-  CommandOutput,
-  LineColor,
-  Theme,
-} from "@/types/terminal";
+import type { CommandOutput, LineColor, Theme } from "@/types/terminal";
 import { FS } from "@/data/filesystem";
 import { PROJECTS } from "@/data/projects";
 import { EXPERIENCE } from "@/data/experience";
@@ -67,9 +63,7 @@ export function OutputBlock({ out, T, onPick }: OutputBlockProps) {
   if (out.type === "joke") return <div style={{ color: T.amber }}>{out.text}</div>;
   if (out.type === "theme") {
     return (
-      <div style={{ color: T.green }}>
-        ✓ theme switched — run `theme` again to toggle back.
-      </div>
+      <div style={{ color: T.green }}>✓ theme switched — run `theme` again to toggle back.</div>
     );
   }
 
@@ -115,7 +109,7 @@ export function OutputBlock({ out, T, onPick }: OutputBlockProps) {
               onClick={() => onPick(`cat ${f}`)}
               style={{ color: T.text, cursor: "pointer" }}
             >
-              <span style={{ color: T.dim }}>-rw-r--r--  </span>
+              <span style={{ color: T.dim }}>-rw-r--r-- </span>
               {f}
             </div>
           ))}
@@ -159,11 +153,7 @@ export function OutputBlock({ out, T, onPick }: OutputBlockProps) {
             <span
               style={{
                 color:
-                  p.state === "RUNNING"
-                    ? T.green
-                    : p.state === "SLEEPING"
-                    ? T.accent
-                    : T.amber,
+                  p.state === "RUNNING" ? T.green : p.state === "SLEEPING" ? T.accent : T.amber,
               }}
             >
               {p.state}
@@ -212,9 +202,7 @@ export function OutputBlock({ out, T, onPick }: OutputBlockProps) {
       <div style={{ display: "grid", gap: 1 }}>
         {FAKE_HISTORY.map((h, i) => (
           <div key={i}>
-            <span style={{ color: T.dim, marginRight: 12 }}>
-              {String(i + 1).padStart(3, " ")}
-            </span>
+            <span style={{ color: T.dim, marginRight: 12 }}>{String(i + 1).padStart(3, " ")}</span>
             <span style={{ color: T.text }}>{h}</span>
           </div>
         ))}
@@ -250,25 +238,23 @@ export function OutputBlock({ out, T, onPick }: OutputBlockProps) {
         <div style={{ color: T.dim }}>* Connected — TLS handshake OK</div>
         <div style={{ color: T.green, marginTop: 4 }}>{"{"}</div>
         <div style={{ color: T.text, paddingLeft: 16 }}>
-          {"\"status\": "}
+          {'"status": '}
           <span style={{ color: T.amber }}>200</span>
           {","}
         </div>
         <div style={{ color: T.text, paddingLeft: 16 }}>
-          {"\"community\": "}
-          <span style={{ color: T.accent }}>{"\"Medellin.js\""}</span>
+          {'"community": '}
+          <span style={{ color: T.accent }}>{'"Medellin.js"'}</span>
           {","}
         </div>
         <div style={{ color: T.text, paddingLeft: 16 }}>
-          {"\"developers\": "}
+          {'"developers": '}
           <span style={{ color: T.amber }}>8000</span>
           {","}
         </div>
         <div style={{ color: T.text, paddingLeft: 16 }}>
-          {"\"message\": "}
-          <span style={{ color: T.accent }}>
-            {"\"Connected to 8,000+ developers. Success!\""}
-          </span>
+          {'"message": '}
+          <span style={{ color: T.accent }}>{'"Connected to 8,000+ developers. Success!"'}</span>
         </div>
         <div style={{ color: T.green }}>{"}"}</div>
       </div>
@@ -366,10 +352,7 @@ export function OutputBlock({ out, T, onPick }: OutputBlockProps) {
     return (
       <div style={{ display: "grid", gap: 8 }}>
         {EDUCATION.map((e) => (
-          <div
-            key={e.school}
-            style={{ borderLeft: `2px solid ${T.accent}`, paddingLeft: 12 }}
-          >
+          <div key={e.school} style={{ borderLeft: `2px solid ${T.accent}`, paddingLeft: 12 }}>
             <div style={{ color: T.bright, fontWeight: 600 }}>{e.deg}</div>
             <div style={{ color: T.text, fontSize: 13 }}>{e.school}</div>
             <div style={{ color: T.dim, fontSize: 12 }}>{e.when}</div>
@@ -422,17 +405,17 @@ export function OutputBlock({ out, T, onPick }: OutputBlockProps) {
       <div style={{ display: "grid", gap: 5 }}>
         <div style={{ color: T.green }}>$ cat ./hire.txt</div>
         <div>
-          <span style={{ color: T.dim }}>status   </span>
+          <span style={{ color: T.dim }}>status </span>
           <span style={{ color: T.amber }}>open to freelance & advisory</span>
         </div>
         <div>
-          <span style={{ color: T.dim }}>email    </span>
+          <span style={{ color: T.dim }}>email </span>
           <a href={`mailto:${CONTACT_EMAIL}`} style={{ color: T.accent }}>
             {CONTACT_EMAIL}
           </a>
         </div>
         <div>
-          <span style={{ color: T.dim }}>also     </span>
+          <span style={{ color: T.dim }}>also </span>
           <a
             href="https://www.linkedin.com/in/khriztianmoreno/"
             target="_blank"
@@ -457,8 +440,7 @@ export function OutputBlock({ out, T, onPick }: OutputBlockProps) {
         {out.msg || "command not found"}: {out.cmd}
         {out.suggest && (
           <span style={{ color: T.dim }}>
-            {"  "}— did you mean{" "}
-            <span style={{ color: T.green }}>{out.suggest}</span>?
+            {"  "}— did you mean <span style={{ color: T.green }}>{out.suggest}</span>?
           </span>
         )}
       </div>

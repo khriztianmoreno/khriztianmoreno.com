@@ -1,20 +1,11 @@
 "use client";
 
-import {
-  useCallback,
-  useEffect,
-  useRef,
-  useState,
-} from "react";
+import { useCallback, useEffect, useRef, useState } from "react";
 import type { KeyboardEvent } from "react";
 
 import faceImage from "@/public/face.png";
 
-import type {
-  CommandOutput,
-  HistoryItem,
-  ThemeName,
-} from "@/types/terminal";
+import type { CommandOutput, HistoryItem, ThemeName } from "@/types/terminal";
 import { THEMES } from "@/lib/themes";
 import { CMD_NAMES, COMMANDS } from "@/data/commands";
 import { ALIASES } from "@/data/aliases";
@@ -41,12 +32,9 @@ const COMPLETION_POOL = [...CMD_NAMES, "ls", "cd", "cat"];
 export function Terminal() {
   const [themeName, setThemeName] = useState<ThemeName>("dark");
   const T = THEMES[themeName];
-  const toggleTheme = () =>
-    setThemeName((t) => (t === "dark" ? "light" : "dark"));
+  const toggleTheme = () => setThemeName((t) => (t === "dark" ? "light" : "dark"));
 
-  const [history, setHistory] = useState<HistoryItem[]>([
-    { id: 0, kind: "banner" },
-  ]);
+  const [history, setHistory] = useState<HistoryItem[]>([{ id: 0, kind: "banner" }]);
   const [input, setInput] = useState("");
   const [cmdLog, setCmdLog] = useState<string[]>([]);
   const [logIdx, setLogIdx] = useState(-1);
@@ -61,9 +49,7 @@ export function Terminal() {
   // First matching completion candidate for the current input.
   const ghost =
     input &&
-    COMPLETION_POOL.find(
-      (c) => c.startsWith(input.toLowerCase()) && c !== input.toLowerCase(),
-    );
+    COMPLETION_POOL.find((c) => c.startsWith(input.toLowerCase()) && c !== input.toLowerCase());
 
   // Auto-scroll to the bottom whenever the session grows.
   useEffect(() => {
@@ -85,10 +71,7 @@ export function Terminal() {
   }, []);
 
   // Runs the command pointed to by a virtual file (e.g. README.md -> whoami).
-  const runVirtual = (
-    key: string,
-    push: (out: CommandOutput) => void,
-  ) => {
+  const runVirtual = (key: string, push: (out: CommandOutput) => void) => {
     if (key === "__blog") {
       push({ type: "filelist", files: BLOG_POSTS, hint: "cat <file> to read" });
       return;
@@ -112,10 +95,7 @@ export function Terminal() {
       const arg = args.join(" ");
       const lc = cmd.toLowerCase();
       const push = (out: CommandOutput) =>
-        setHistory((h) => [
-          ...h,
-          { id: idRef.current++, kind: "cmd", cmd: line, out },
-        ]);
+        setHistory((h) => [...h, { id: idRef.current++, kind: "cmd", cmd: line, out }]);
 
       // Resolve user-defined aliases (bio -> whoami, etc.).
       const aliasHit = ALIASES.find((a) => a.from === lc);
@@ -321,8 +301,7 @@ export function Terminal() {
       style={{
         minHeight: "100vh",
         background: T.bg,
-        fontFamily:
-          "var(--font-jetbrains-mono), ui-monospace, 'SF Mono', Menlo, monospace",
+        fontFamily: "var(--font-jetbrains-mono), ui-monospace, 'SF Mono', Menlo, monospace",
         color: T.text,
         transition: "background .3s, color .3s",
       }}

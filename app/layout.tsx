@@ -200,8 +200,7 @@ const websiteSchema = {
   "@id": `${SITE_URL}/#website`,
   name: `${HANDLE}.dev`,
   url: SITE_URL,
-  description:
-    "Interactive terminal-style portfolio of Cristian Moreno (khriztianmoreno)",
+  description: "Interactive terminal-style portfolio of Cristian Moreno (khriztianmoreno)",
   author: { "@id": `${SITE_URL}/#person` },
   potentialAction: {
     "@type": "SearchAction",
@@ -241,15 +240,11 @@ export default function RootLayout({
         <script
           type="application/ld+json"
           dangerouslySetInnerHTML={{
-            __html: JSON.stringify([
-              personSchema,
-              websiteSchema,
-              profilePageSchema,
-            ]),
+            __html: JSON.stringify([personSchema, websiteSchema, profilePageSchema]),
           }}
         />
       </head>
-      <body className="min-h-full flex flex-col">{children}</body>
+      <body className="flex min-h-full flex-col">{children}</body>
     </html>
   );
 }

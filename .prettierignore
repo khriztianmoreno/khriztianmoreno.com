@@ -1,0 +1,44 @@
+# Build / dependency artifacts
+node_modules/
+.next/
+out/
+build/
+dist/
+coverage/
+
+# Auto-generated
+next-env.d.ts
+.next/types/
+*.tsbuildinfo
+
+# Lockfiles — let the package manager own these.
+package-lock.json
+yarn.lock
+pnpm-lock.yaml
+
+# Editor / OS noise
+.DS_Store
+.idea/
+.vscode/
+
+# Cursor / agent tooling — not project source.
+.agents/
+.claude/
+.cursor/
+
+# Logs
+*.log
+
+# Public binary assets (no need to format).
+public/*.png
+public/*.jpg
+public/*.jpeg
+public/*.gif
+public/*.svg
+public/*.ico
+public/*.webp
+
+# App icons handled by Next.js convention.
+app/icon.png
+app/apple-icon.png
+app/favicon.ico

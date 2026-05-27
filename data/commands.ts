@@ -32,19 +32,19 @@ export const COMMANDS: Record<string, Command> = {
     }),
   },
 
-  experience: { desc: "career history — git log style",  run: () => ({ type: "experience" }) },
-  cv:         { desc: "career history (alias of experience)", run: () => ({ type: "experience" }) },
-  skills:     { desc: "tech proficiency bars",           run: () => ({ type: "skills" }) },
+  experience: { desc: "career history — git log style", run: () => ({ type: "experience" }) },
+  cv: { desc: "career history (alias of experience)", run: () => ({ type: "experience" }) },
+  skills: { desc: "tech proficiency bars", run: () => ({ type: "skills" }) },
 
   stack: {
     desc: "current daily-driver stack",
     run: () => ({ type: "stack", items: DAILY_STACK }),
   },
 
-  awards:      { desc: "recognitions & expert titles",   run: () => ({ type: "awards" }) },
-  education:   { desc: "degrees & institutions",         run: () => ({ type: "education" }) },
+  awards: { desc: "recognitions & expert titles", run: () => ({ type: "awards" }) },
+  education: { desc: "degrees & institutions", run: () => ({ type: "education" }) },
   communities: { desc: "user groups & confs I help run", run: () => ({ type: "communities" }) },
-  socials:     { desc: "links to every profile",         run: () => ({ type: "socials" }) },
+  socials: { desc: "links to every profile", run: () => ({ type: "socials" }) },
 
   blog: {
     desc: "open the blog in a new tab",
@@ -70,19 +70,30 @@ export const COMMANDS: Record<string, Command> = {
       type: "lines",
       lines: [
         { t: "Best channel: LinkedIn DM or Twitter/X.", c: "text" },
-        { t: "→ linkedin.com/in/khriztianmoreno", c: "accent", link: "https://www.linkedin.com/in/khriztianmoreno/" },
-        { t: "→ twitter.com/khriztianmoreno",     c: "accent", link: "https://twitter.com/khriztianmoreno" },
+        {
+          t: "→ linkedin.com/in/khriztianmoreno",
+          c: "accent",
+          link: "https://www.linkedin.com/in/khriztianmoreno/",
+        },
+        {
+          t: "→ twitter.com/khriztianmoreno",
+          c: "accent",
+          link: "https://twitter.com/khriztianmoreno",
+        },
       ],
     }),
   },
 
-  top:    { desc: "what's eating my CPU right now",      run: () => ({ type: "top" }) },
-  ps:     { desc: "running processes (alias of top)",    run: () => ({ type: "top" }) },
-  uname:  { desc: "system / stack info — try `uname -a`", run: () => ({ type: "uname", full: false }) },
-  alias:  { desc: "show friendly command shortcuts",     run: () => ({ type: "alias" }) },
-  theme:  { desc: "toggle dark / light mode",            run: () => ({ type: "theme" }) },
-  clear:  { desc: "clear the session",                   run: () => ({ type: "clear" }) },
-  banner: { desc: "redraw the welcome banner",           run: () => ({ type: "banner" }) },
+  top: { desc: "what's eating my CPU right now", run: () => ({ type: "top" }) },
+  ps: { desc: "running processes (alias of top)", run: () => ({ type: "top" }) },
+  uname: {
+    desc: "system / stack info — try `uname -a`",
+    run: () => ({ type: "uname", full: false }),
+  },
+  alias: { desc: "show friendly command shortcuts", run: () => ({ type: "alias" }) },
+  theme: { desc: "toggle dark / light mode", run: () => ({ type: "theme" }) },
+  clear: { desc: "clear the session", run: () => ({ type: "clear" }) },
+  banner: { desc: "redraw the welcome banner", run: () => ({ type: "banner" }) },
 };
 
 // Cached list of command names — used by help, palette and auto-complete.

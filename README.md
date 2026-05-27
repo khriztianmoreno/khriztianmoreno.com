@@ -1,36 +1,321 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+<div align="center">
 
-## Getting Started
+<!-- OG Image generada dinámicamente con Next.js ImageResponse -->
+<img src="https://khriztianmoreno.dev/opengraph-image" alt="khriztianmoreno — AI Fullstack Engineer" width="100%" style="border-radius:12px" />
 
-First, run the development server:
+<br />
+<br />
 
-```bash
-npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
+# `khriztianmoreno.com`
+
+**Interactive terminal-style portfolio** — type commands, explore a career, hire a developer.
+
+[![Live](https://img.shields.io/badge/Live-khriztianmoreno.dev-7dd3fc?style=for-the-badge&logo=vercel&logoColor=white)](https://khriztianmoreno.dev)
+[![Next.js](https://img.shields.io/badge/Next.js-16-black?style=for-the-badge&logo=nextdotjs)](https://nextjs.org)
+[![TypeScript](https://img.shields.io/badge/TypeScript-5-3178c6?style=for-the-badge&logo=typescript&logoColor=white)](https://typescriptlang.org)
+[![Tailwind CSS](https://img.shields.io/badge/Tailwind-4-38bdf8?style=for-the-badge&logo=tailwindcss&logoColor=white)](https://tailwindcss.com)
+[![License](https://img.shields.io/badge/License-MIT-a3e635?style=for-the-badge)](./LICENSE)
+
+</div>
+
+---
+
+## ✦ Preview
+
+```
+┌────────────────────────────────────────────────────────────────┐
+│  ●  ●  ●              khriztianmoreno.com — zsh          [dark]      │
+├────────────────────────────────────────────────────────────────┤
+│                                                                      │
+│   ██╗  ██╗██╗  ██╗██████╗ ██╗███████╗████████╗██╗ █████╗        │
+│   ██║ ██╔╝██║  ██║██╔══██╗╚═╝╚══███╔╝╚══██╔══╝██║██╔══██╗       │
+│   █████╔╝ ███████║██████╔╝    ███╔╝     ██║   ██║███████║        │
+│   ██╔═██╗ ██╔══██║██╔══██╗   ███╔╝      ██║   ██║██╔══██║        │
+│   ██║  ██╗██║  ██║██║  ██║  ███████╗    ██║   ██║██║  ██║        │
+│   ╚═╝  ╚═╝╚═╝  ╚═╝╚═╝  ╚═╝  ╚══════╝    ╚═╝   ╚═╝╚═╝  ╚═╝        │
+│                                                                      │
+│    AI Fullstack Engineer · Google Developer Expert · AWS Builder     │
+│                                                                      │
+│    ❯ whoami█                                                         │
+│                                                                      │
+│    [ ls ]  [ whoami ]  [ experience ]  [ skills ]  [ hire ]          │
+└────────────────────────────────────────────────────────────────┘
+└──────────────────────────────────────────────────────────────┘
 ```
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+> A portfolio that runs like a real shell — complete with command history, tab-style autocomplete, a command palette (`⌘K`), dark/light themes, and a virtual filesystem.
 
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
+---
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+## ⌨️ Commands
 
-## Learn More
+Type any of these directly in the terminal. Hit `Tab` or `↑↓` to navigate history.
 
-To learn more about Next.js, take a look at the following resources:
+### 👤 About
 
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
+| Command       | Alias | Description                                     |
+| ------------- | ----- | ----------------------------------------------- |
+| `whoami`      | `bio` | Short personal story                            |
+| `experience`  | `cv`  | Career history in `git log` style               |
+| `education`   | —     | Degrees & institutions                          |
+| `awards`      | —     | Microsoft MVP, GDE, AWS Builder, Cloudinary MDE |
+| `communities` | —     | User groups & conferences                       |
+| `socials`     | —     | Every social profile link                       |
 
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
+### 🛠 Skills & Stack
 
-## Deploy on Vercel
+| Command    | Description                                           |
+| ---------- | ----------------------------------------------------- |
+| `skills`   | Tech proficiency bars (JavaScript, React, Vue, Node…) |
+| `stack`    | Current daily-driver stack                            |
+| `top`      | Active projects — `ps`-style process table            |
+| `uname -a` | Full system / stack info                              |
 
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
+### 📄 Content
 
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+| Command   | Description                                                                     |
+| --------- | ------------------------------------------------------------------------------- |
+| `blog`    | Opens [blog.khriztianmoreno.dev](https://blog.khriztianmoreno.dev) in a new tab |
+| `resume`  | Downloads `CV_Cristian.pdf`                                                     |
+| `hire`    | How to start a project together                                                 |
+| `contact` | Best ways to reach out                                                          |
+
+### 🖥 Terminal Utilities
+
+| Command   | Description                     |
+| --------- | ------------------------------- |
+| `help`    | List every available command    |
+| `theme`   | Toggle dark ↔ light mode        |
+| `clear`   | Clear the session               |
+| `banner`  | Redraw the welcome ASCII banner |
+| `alias`   | Show all command shortcuts      |
+| `history` | Session command history         |
+
+### 📂 Filesystem Commands
+
+Navigate the virtual filesystem just like a real shell:
+
+```bash
+ls                  # list current directory
+ls blog/            # list blog posts
+cd blog/            # change into a directory
+cat README.md       # read a file (runs whoami)
+cat experience.log  # read experience log
+cat awards.txt      # read awards file
+```
+
+**Virtual filesystem tree:**
+
+```
+~/
+├── blog/           → latest blog posts
+├── projects/       → top (active projects)
+├── talks/          → communities
+├── socials/        → social links
+├── skills/         → skill bars
+├── README.md       → whoami
+├── experience.log  → experience
+└── awards.txt      → awards
+```
+
+### ⚡ Aliases
+
+| Alias    | Runs     |
+| -------- | -------- |
+| `bio`    | `whoami` |
+| `resume` | `cv`     |
+| `stack`  | `skills` |
+| `ll`     | `ls`     |
+| `ps`     | `top`    |
+
+---
+
+## ⌨️ Keyboard Shortcuts
+
+| Shortcut        | Action                   |
+| --------------- | ------------------------ |
+| `↑` / `↓`       | Navigate command history |
+| `Tab`           | Autocomplete command     |
+| `⌘K` / `Ctrl+K` | Open command palette     |
+| `Esc`           | Close command palette    |
+| `Enter`         | Run command              |
+
+---
+
+## ✦ Feature Highlights
+
+- 🖤 **Dark + Light themes** — inspired by Warp terminal palettes
+- 🔍 **Command Palette** (`⌘K`) — fuzzy-search all commands instantly
+- 📜 **Session history** — `↑↓` cycles through everything you typed
+- 🗂 **Virtual filesystem** — `ls`, `cd`, `cat` work exactly as expected
+- ⚡ **JetBrains Mono** — loaded with `display: swap`, zero layout shift
+- 📱 **Responsive** — traffic lights hidden on mobile, banner scales with `clamp()`
+- 🤖 **Fully typed** — every command, output, and theme key is TypeScript
+
+---
+
+## 🔍 SEO — What's Baked In
+
+This portfolio ships production-grade SEO out of the box:
+
+| Feature                                                      | File                      |
+| ------------------------------------------------------------ | ------------------------- |
+| Rich metadata (OG, Twitter, canonical, robots)               | `app/layout.tsx`          |
+| **Dynamic OG image** (terminal-styled, 1200×630)             | `app/opengraph-image.tsx` |
+| `robots.txt` — allows all, points to sitemap                 | `app/robots.ts`           |
+| `sitemap.xml` — with image sitemaps                          | `app/sitemap.ts`          |
+| `manifest.webmanifest` — PWA-ready                           | `app/manifest.ts`         |
+| **JSON-LD structured data** — Person + WebSite + ProfilePage | `app/layout.tsx`          |
+| `icon.png` + `apple-icon.png` — auto-discovered by Next.js   | `app/`                    |
+
+The dynamic OG image is auto-used by both OpenGraph and Twitter Card — no extra config needed:
+
+```
+https://khriztianmoreno.dev/opengraph-image
+```
+
+---
+
+## 🗂 Project Structure
+
+```
+.
+├── app/
+│   ├── layout.tsx              # Root layout · metadata · JSON-LD
+│   ├── page.tsx                # Mounts the <Terminal /> component
+│   ├── globals.css             # Tailwind base + terminal animations
+│   ├── opengraph-image.tsx     # Dynamic OG image (ImageResponse)
+│   ├── robots.ts               # robots.txt
+│   ├── sitemap.ts              # sitemap.xml
+│   ├── manifest.ts             # manifest.webmanifest
+│   ├── icon.png                # Browser favicon
+│   └── apple-icon.png          # iOS home screen icon
+│
+├── components/terminal/
+│   ├── Terminal.tsx            # Main shell — state, history, theme
+│   ├── CommandPalette.tsx      # ⌘K fuzzy-search overlay
+│   ├── Prompt.tsx              # Input row with cursor
+│   ├── OutputBlock.tsx         # Renders every CommandOutput variant
+│   ├── Banner.tsx              # ASCII art welcome screen
+│   ├── Avatar.tsx              # Profile photo chip
+│   ├── SkillBar.tsx            # Animated proficiency bar
+│   ├── HelpBlock.tsx           # Formatted `help` output
+│   ├── Chip.tsx                # Keyboard shortcut / tag chip
+│   ├── IconBtn.tsx             # Theme toggle button
+│   └── index.ts                # Re-exports
+│
+├── data/                       # ✏️  Edit these to personalise
+│   ├── commands.ts             # All named commands + their output
+│   ├── experience.ts           # Career history items
+│   ├── skills.ts               # Skill bars + daily stack
+│   ├── projects.ts             # `top` process table
+│   ├── awards.ts               # Expert / MVP recognitions
+│   ├── education.ts            # Degrees
+│   ├── communities.ts          # User groups & conferences
+│   ├── socials.ts              # Social profile URLs
+│   ├── blog-posts.ts           # Latest post filenames
+│   ├── aliases.ts              # Command aliases
+│   ├── suggested.ts            # Quick-action chips below terminal
+│   ├── filesystem.ts           # Virtual ls/cd/cat tree
+│   └── history.ts              # Pre-seeded session history
+│
+├── lib/
+│   ├── constants.ts            # CV_PDF, BLOG_URL, SITE_URL
+│   └── themes.ts               # Dark / light color palettes
+│
+└── types/
+    └── terminal.ts             # All shared TS types
+```
+
+---
+
+## 🚀 Getting Started
+
+```bash
+# 1. Clone the repo
+git clone https://github.com/khriztianmoreno/khriztianmoreno-nuxt-site.git
+cd khriztianmoreno-nuxt-site
+
+# 2. Install dependencies
+npm install
+
+# 3. Start the dev server
+npm run dev
+```
+
+Open [http://localhost:3000](http://localhost:3000) and start typing commands.
+
+### Other scripts
+
+```bash
+npm run build   # production build (also pre-renders OG image, sitemap, robots)
+npm run start   # serve the production build
+npm run lint    # ESLint
+```
+
+---
+
+## ✏️ Customisation
+
+All portfolio content lives in the `data/` directory — no component changes needed:
+
+| File                      | What to edit                                |
+| ------------------------- | ------------------------------------------- |
+| `data/commands.ts`        | `whoami` bio text, contact links, hire copy |
+| `data/experience.ts`      | Company, role, dates and notes              |
+| `data/skills.ts`          | Skill bars and daily stack list             |
+| `data/projects.ts`        | Active projects shown by `top`              |
+| `data/awards.ts`          | Expert titles and recognitions              |
+| `data/education.ts`       | Degrees and institutions                    |
+| `data/communities.ts`     | User groups and conferences                 |
+| `data/socials.ts`         | Social profile URLs                         |
+| `data/blog-posts.ts`      | Latest blog post filenames                  |
+| `data/suggested.ts`       | Quick-action chips below the terminal       |
+| `data/filesystem.ts`      | Virtual filesystem tree (ls / cd / cat)     |
+| `lib/constants.ts`        | CV PDF URL, blog URL, site URL              |
+| `app/opengraph-image.tsx` | OG image design (name, title, tags)         |
+| `app/layout.tsx`          | SEO metadata, JSON-LD schemas               |
+
+---
+
+## 🎨 Tech Stack
+
+<div align="center">
+
+| Layer     | Technology                                                                                       |
+| --------- | ------------------------------------------------------------------------------------------------ |
+| Framework | [Next.js 16](https://nextjs.org) (App Router · Turbopack)                                        |
+| Language  | [TypeScript 5](https://typescriptlang.org)                                                       |
+| Styling   | [Tailwind CSS 4](https://tailwindcss.com)                                                        |
+| Font      | [JetBrains Mono](https://fonts.google.com/specimen/JetBrains+Mono) via `next/font`               |
+| OG Images | [`next/og`](https://nextjs.org/docs/app/api-reference/functions/image-response) (Satori + Resvg) |
+| Icons     | Auto-discovered `icon.png` / `apple-icon.png`                                                    |
+| Deploy    | [Vercel](https://vercel.com)                                                                     |
+
+</div>
+
+---
+
+## 📦 Deploy
+
+The fastest path is one click on Vercel:
+
+[![Deploy with Vercel](https://vercel.com/button)](https://vercel.com/new/clone?repository-url=https://github.com/khriztianmoreno/khriztianmoreno-nuxt-site)
+
+Or deploy anywhere that runs Node.js — all SEO routes (`/sitemap.xml`, `/robots.txt`, `/opengraph-image`, `/manifest.webmanifest`) are **statically pre-rendered** at build time.
+
+---
+
+## 🪪 License
+
+MIT © [Cristian Moreno](https://khriztianmoreno.dev) — fork it, customise it, ship your own.
+
+---
+
+<div align="center">
+
+Made with `♥` in Medellín, Colombia 🇨🇴
+
+**[khriztianmoreno.dev](https://khriztianmoreno.dev)** · [@khriztianmoreno](https://twitter.com/khriztianmoreno)
+
+</div>
