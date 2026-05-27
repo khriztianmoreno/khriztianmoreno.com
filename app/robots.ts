@@ -8,7 +8,7 @@ export default function robots(): MetadataRoute.Robots {
         allow: "/",
       },
     ],
-    sitemap: "https://khriztianmoreno.dev/sitemap.xml",
-    host: "https://khriztianmoreno.dev",
+    sitemap: "https://khriztianmoreno.com/sitemap.xml",
+    host: "https://khriztianmoreno.com",
   };
 }

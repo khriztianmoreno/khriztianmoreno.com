@@ -1,7 +1,7 @@
 <div align="center">
 
-<!-- OG Image generada dinámicamente con Next.js ImageResponse -->
-<img src="https://khriztianmoreno.dev/opengraph-image" alt="khriztianmoreno — AI Fullstack Engineer" width="100%" style="border-radius:12px" />
+<!-- Screenshot real del portfolio terminal — sirve también como OG image en producción -->
+<img src="public/opengraph-image.jpg" alt="khriztianmoreno — Interactive terminal portfolio. AI Fullstack Engineer · Microsoft MVP · Google Developer Expert · AWS Community Builder" width="100%" style="border-radius:12px" />
 
 <br />
 <br />
@@ -10,7 +10,7 @@
 
 **Interactive terminal-style portfolio** — type commands, explore a career, hire a developer.
 
-[![Live](https://img.shields.io/badge/Live-khriztianmoreno.dev-7dd3fc?style=for-the-badge&logo=vercel&logoColor=white)](https://khriztianmoreno.dev)
+[![Live](https://img.shields.io/badge/Live-khriztianmoreno.com-7dd3fc?style=for-the-badge&logo=vercel&logoColor=white)](https://khriztianmoreno.com)
 [![Next.js](https://img.shields.io/badge/Next.js-16-black?style=for-the-badge&logo=nextdotjs)](https://nextjs.org)
 [![TypeScript](https://img.shields.io/badge/TypeScript-5-3178c6?style=for-the-badge&logo=typescript&logoColor=white)](https://typescriptlang.org)
 [![Tailwind CSS](https://img.shields.io/badge/Tailwind-4-38bdf8?style=for-the-badge&logo=tailwindcss&logoColor=white)](https://tailwindcss.com)
@@ -23,23 +23,22 @@
 ## ✦ Preview
 
 ```
-┌────────────────────────────────────────────────────────────────┐
-│  ●  ●  ●              khriztianmoreno.com — zsh          [dark]      │
-├────────────────────────────────────────────────────────────────┤
-│                                                                      │
-│   ██╗  ██╗██╗  ██╗██████╗ ██╗███████╗████████╗██╗ █████╗        │
-│   ██║ ██╔╝██║  ██║██╔══██╗╚═╝╚══███╔╝╚══██╔══╝██║██╔══██╗       │
-│   █████╔╝ ███████║██████╔╝    ███╔╝     ██║   ██║███████║        │
-│   ██╔═██╗ ██╔══██║██╔══██╗   ███╔╝      ██║   ██║██╔══██║        │
-│   ██║  ██╗██║  ██║██║  ██║  ███████╗    ██║   ██║██║  ██║        │
-│   ╚═╝  ╚═╝╚═╝  ╚═╝╚═╝  ╚═╝  ╚══════╝    ╚═╝   ╚═╝╚═╝  ╚═╝        │
-│                                                                      │
-│    AI Fullstack Engineer · Google Developer Expert · AWS Builder     │
-│                                                                      │
-│    ❯ whoami█                                                         │
-│                                                                      │
-│    [ ls ]  [ whoami ]  [ experience ]  [ skills ]  [ hire ]          │
-└────────────────────────────────────────────────────────────────┘
+┌──────────────────────────────────────────────────────────────┐
+│  ●  ●  ●          khriztianmoreno.com — zsh           [dark] │
+├──────────────────────────────────────────────────────────────┤
+│                                                              │
+│  ██╗  ██╗██╗  ██╗██████╗ ██╗███████╗████████╗██╗  █████╗   │
+│  ██║ ██╔╝██║  ██║██╔══██╗╚═╝╚══███╔╝╚══██╔══╝██║ ██╔══██╗  │
+│  █████╔╝ ███████║██████╔╝    ███╔╝     ██║   ██║ ███████║  │
+│  ██╔═██╗ ██╔══██║██╔══██╗   ███╔╝      ██║   ██║ ██╔══██║  │
+│  ██║  ██╗██║  ██║██║  ██║  ███████╗    ██║   ██║ ██║  ██║  │
+│  ╚═╝  ╚═╝╚═╝  ╚═╝╚═╝  ╚═╝  ╚══════╝   ╚═╝   ╚═╝ ╚═╝  ╚═╝  │
+│                                                              │
+│  AI Fullstack Engineer · GDE · AWS Builder · 15y exp 🇨🇴    │
+│                                                              │
+│  ❯ whoami█                                                   │
+│                                                              │
+│  [ ls ]  [ whoami ]  [ experience ]  [ skills ]  [ hire ]   │
 └──────────────────────────────────────────────────────────────┘
 ```
 
@@ -75,7 +74,7 @@ Type any of these directly in the terminal. Hit `Tab` or `↑↓` to navigate hi
 
 | Command   | Description                                                                     |
 | --------- | ------------------------------------------------------------------------------- |
-| `blog`    | Opens [blog.khriztianmoreno.dev](https://blog.khriztianmoreno.dev) in a new tab |
+| `blog`    | Opens [blog.khriztianmoreno.com](https://blog.khriztianmoreno.com) in a new tab |
 | `resume`  | Downloads `CV_Cristian.pdf`                                                     |
 | `hire`    | How to start a project together                                                 |
 | `contact` | Best ways to reach out                                                          |
@@ -158,20 +157,21 @@ cat awards.txt      # read awards file
 
 This portfolio ships production-grade SEO out of the box:
 
-| Feature                                                      | File                      |
-| ------------------------------------------------------------ | ------------------------- |
-| Rich metadata (OG, Twitter, canonical, robots)               | `app/layout.tsx`          |
-| **Dynamic OG image** (terminal-styled, 1200×630)             | `app/opengraph-image.tsx` |
-| `robots.txt` — allows all, points to sitemap                 | `app/robots.ts`           |
-| `sitemap.xml` — with image sitemaps                          | `app/sitemap.ts`          |
-| `manifest.webmanifest` — PWA-ready                           | `app/manifest.ts`         |
-| **JSON-LD structured data** — Person + WebSite + ProfilePage | `app/layout.tsx`          |
-| `icon.png` + `apple-icon.png` — auto-discovered by Next.js   | `app/`                    |
+| Feature                                                      | File                         |
+| ------------------------------------------------------------ | ---------------------------- |
+| Rich metadata (OG, Twitter, canonical, robots)               | `app/layout.tsx`             |
+| **Static OG image** (real terminal screenshot, auto-served)  | `app/opengraph-image.jpg`    |
+| OG image alt text                                            | `app/opengraph-image.alt.txt`|
+| `robots.txt` — allows all, points to sitemap                 | `app/robots.ts`              |
+| `sitemap.xml` — with image sitemaps                          | `app/sitemap.ts`             |
+| `manifest.webmanifest` — PWA-ready                           | `app/manifest.ts`            |
+| **JSON-LD structured data** — Person + WebSite + ProfilePage | `app/layout.tsx`             |
+| `icon.png` + `apple-icon.png` — auto-discovered by Next.js   | `app/`                       |
 
-The dynamic OG image is auto-used by both OpenGraph and Twitter Card — no extra config needed:
+The OG image is auto-used by both OpenGraph and Twitter Card — Next.js reads the file and generates the `<meta>` tags at build time:
 
 ```
-https://khriztianmoreno.dev/opengraph-image
+https://khriztianmoreno.com/opengraph-image.jpg
 ```
 
 ---
@@ -181,15 +181,16 @@ https://khriztianmoreno.dev/opengraph-image
 ```
 .
 ├── app/
-│   ├── layout.tsx              # Root layout · metadata · JSON-LD
-│   ├── page.tsx                # Mounts the <Terminal /> component
-│   ├── globals.css             # Tailwind base + terminal animations
-│   ├── opengraph-image.tsx     # Dynamic OG image (ImageResponse)
-│   ├── robots.ts               # robots.txt
-│   ├── sitemap.ts              # sitemap.xml
-│   ├── manifest.ts             # manifest.webmanifest
-│   ├── icon.png                # Browser favicon
-│   └── apple-icon.png          # iOS home screen icon
+│   ├── layout.tsx                  # Root layout · metadata · JSON-LD
+│   ├── page.tsx                    # Mounts the <Terminal /> component
+│   ├── globals.css                 # Tailwind base + terminal animations
+│   ├── opengraph-image.jpg         # OG image (terminal screenshot) ← auto-discovered
+│   ├── opengraph-image.alt.txt     # Alt text for the OG image
+│   ├── robots.ts                   # robots.txt
+│   ├── sitemap.ts                  # sitemap.xml
+│   ├── manifest.ts                 # manifest.webmanifest
+│   ├── icon.png                    # Browser favicon
+│   └── apple-icon.png              # iOS home screen icon
 │
 ├── components/terminal/
 │   ├── Terminal.tsx            # Main shell — state, history, theme
@@ -273,7 +274,7 @@ All portfolio content lives in the `data/` directory — no component changes ne
 | `data/suggested.ts`       | Quick-action chips below the terminal       |
 | `data/filesystem.ts`      | Virtual filesystem tree (ls / cd / cat)     |
 | `lib/constants.ts`        | CV PDF URL, blog URL, site URL              |
-| `app/opengraph-image.tsx` | OG image design (name, title, tags)         |
+| `app/opengraph-image.jpg` | OG image (replace with your own screenshot) |
 | `app/layout.tsx`          | SEO metadata, JSON-LD schemas               |
 
 ---
@@ -288,7 +289,7 @@ All portfolio content lives in the `data/` directory — no component changes ne
 | Language  | [TypeScript 5](https://typescriptlang.org)                                                       |
 | Styling   | [Tailwind CSS 4](https://tailwindcss.com)                                                        |
 | Font      | [JetBrains Mono](https://fonts.google.com/specimen/JetBrains+Mono) via `next/font`               |
-| OG Images | [`next/og`](https://nextjs.org/docs/app/api-reference/functions/image-response) (Satori + Resvg) |
+| OG Image  | Static `opengraph-image.jpg` — auto-served by Next.js App Router                                 |
 | Icons     | Auto-discovered `icon.png` / `apple-icon.png`                                                    |
 | Deploy    | [Vercel](https://vercel.com)                                                                     |
 
@@ -302,13 +303,13 @@ The fastest path is one click on Vercel:
 
 [![Deploy with Vercel](https://vercel.com/button)](https://vercel.com/new/clone?repository-url=https://github.com/khriztianmoreno/khriztianmoreno-nuxt-site)
 
-Or deploy anywhere that runs Node.js — all SEO routes (`/sitemap.xml`, `/robots.txt`, `/opengraph-image`, `/manifest.webmanifest`) are **statically pre-rendered** at build time.
+Or deploy anywhere that runs Node.js — all SEO routes (`/sitemap.xml`, `/robots.txt`, `/opengraph-image.jpg`, `/manifest.webmanifest`) are **statically pre-rendered** at build time.
 
 ---
 
 ## 🪪 License
 
-MIT © [Cristian Moreno](https://khriztianmoreno.dev) — fork it, customise it, ship your own.
+MIT © [Cristian Moreno](https://khriztianmoreno.com) — fork it, customise it, ship your own.
 
 ---
 
@@ -316,6 +317,6 @@ MIT © [Cristian Moreno](https://khriztianmoreno.dev) — fork it, customise it,
 
 Made with `♥` in Medellín, Colombia 🇨🇴
 
-**[khriztianmoreno.dev](https://khriztianmoreno.dev)** · [@khriztianmoreno](https://twitter.com/khriztianmoreno)
+**[khriztianmoreno.com](https://khriztianmoreno.com)** · [@khriztianmoreno](https://twitter.com/khriztianmoreno)
 
 </div>

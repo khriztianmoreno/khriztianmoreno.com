@@ -25,8 +25,8 @@ import { Prompt } from "./Prompt";
 const COMPLETION_POOL = [...CMD_NAMES, "ls", "cd", "cat"];
 
 // ═══════════════════════════════════════════════════════════════
-// khriztianmoreno.dev — Warp-style interactive terminal portfolio
-// Fuses .dev (awards/community) + .com (CV).
+// khriztianmoreno.com — Warp-style interactive terminal portfolio
+// Fuses .com (awards/community) + .com (CV).
 // Unix-like: ls / cd / cat / top / history / uname / alias / curl
 // ═══════════════════════════════════════════════════════════════
 export function Terminal() {

@@ -11,7 +11,7 @@ const jetbrainsMono = JetBrains_Mono({
 });
 
 // ─── Constants ────────────────────────────────────────────────────────────────
-const SITE_URL = "https://khriztianmoreno.dev";
+const SITE_URL = "https://khriztianmoreno.com";
 const FULL_NAME = "Cristian Moreno";
 const HANDLE = "khriztianmoreno";
 
@@ -30,7 +30,7 @@ export const metadata: Metadata = {
 
   title: {
     default: `${HANDLE} · AI Fullstack Engineer`,
-    template: `%s · ${HANDLE}.dev`,
+    template: `%s · ${HANDLE}.com`,
   },
 
   description:

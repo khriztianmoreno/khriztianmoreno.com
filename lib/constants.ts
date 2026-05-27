@@ -5,6 +5,6 @@ export const CV_PDF =
 
 export const BLOG_URL = "https://blog.khriztianmoreno.dev/";
 
-export const SITE_URL = "https://khriztianmoreno.dev/";
+export const SITE_URL = "https://khriztianmoreno.com/";
 
 export const CONTACT_EMAIL = "khriztianmoreno@gmail.com";
