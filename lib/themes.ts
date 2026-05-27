@@ -1,0 +1,41 @@
+import type { Theme, ThemeName } from "@/types/terminal";
+
+// Dark + light color palettes inspired by Warp terminal.
+export const THEMES: Record<ThemeName, Theme> = {
+  dark: {
+    bg: "radial-gradient(ellipse at 50% 0%, #161b26 0%, #0c0f16 60%, #080a0f 100%)",
+    panel: "#0d1017",
+    chrome: "#11151e",
+    border: "#232a38",
+    chip: "#161b27",
+    chipBorder: "#283041",
+    text: "#cbd5e1",
+    bright: "#e2e8f0",
+    dim: "#5b6470",
+    accent: "#7dd3fc",
+    green: "#a3e635",
+    amber: "#fbbf24",
+    pink: "#f0abfc",
+    red: "#fb7185",
+    track: "#283041",
+    hover: "#1c2230",
+  },
+  light: {
+    bg: "radial-gradient(ellipse at 50% 0%, #ffffff 0%, #eef1f5 60%, #e6e9ee 100%)",
+    panel: "#fbfcfd",
+    chrome: "#f0f2f5",
+    border: "#d6dbe2",
+    chip: "#eef1f5",
+    chipBorder: "#d6dbe2",
+    text: "#3a4452",
+    bright: "#10151d",
+    dim: "#8b94a3",
+    accent: "#0284c7",
+    green: "#3f8f1f",
+    amber: "#b45309",
+    pink: "#a21caf",
+    red: "#dc2626",
+    track: "#dde1e8",
+    hover: "#e7eaef",
+  },
+};
