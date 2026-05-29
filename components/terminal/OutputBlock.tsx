@@ -123,44 +123,68 @@ export function OutputBlock({ out, T, onPick }: OutputBlockProps) {
 
   if (out.type === "top") {
     return (
-      <div style={{ fontSize: 13 }}>
-        <div style={{ color: T.dim, marginBottom: 4 }}>
-          tasks: {PROJECTS.length} · load avg: caffeinated ☕ · uptime: 13 years
-        </div>
-        <div
-          style={{
-            display: "flex",
-            gap: 14,
-            color: T.dim,
-            borderBottom: `1px solid ${T.border}`,
-            paddingBottom: 3,
-          }}
-        >
-          <span style={{ minWidth: 34 }}>PID</span>
-          <span style={{ minWidth: 142 }}>COMMAND</span>
-          <span style={{ minWidth: 48 }}>%CPU</span>
-          <span style={{ minWidth: 40 }}>MEM</span>
-          <span>STATE</span>
-        </div>
-        {PROJECTS.map((p) => (
-          <div key={p.pid} style={{ display: "flex", gap: 14, marginTop: 3 }}>
-            <span style={{ minWidth: 34, color: T.dim }}>{p.pid}</span>
-            <span style={{ minWidth: 142, color: T.bright }}>{p.name}</span>
-            <span style={{ minWidth: 48, color: p.cpu > 30 ? T.green : T.dim }}>
-              {p.cpu.toFixed(1)}
-            </span>
-            <span style={{ minWidth: 40, color: T.dim }}>{p.mem}</span>
-            <span
-              style={{
-                color:
-                  p.state === "RUNNING" ? T.green : p.state === "SLEEPING" ? T.accent : T.amber,
-              }}
-            >
-              {p.state}
-              <span style={{ color: T.dim }}> ({p.note})</span>
-            </span>
+      <div
+        className="terminal-top-container"
+        style={{
+          fontSize: 13,
+          overflowX: "auto",
+          width: "100%",
+          paddingBottom: 6,
+          scrollbarWidth: "thin",
+        }}
+      >
+        <style>{`
+          .terminal-top-container::-webkit-scrollbar {
+            height: 4px;
+          }
+          .terminal-top-container::-webkit-scrollbar-track {
+            background: transparent;
+          }
+          .terminal-top-container::-webkit-scrollbar-thumb {
+            background: ${T.border};
+            border-radius: 2px;
+          }
+        `}</style>
+        <div style={{ minWidth: 460 }}>
+          <div style={{ color: T.dim, marginBottom: 4 }}>
+            tasks: {PROJECTS.length} · load avg: caffeinated ☕ · uptime: 13 years
           </div>
-        ))}
+          <div
+            style={{
+              display: "flex",
+              gap: 10,
+              color: T.dim,
+              borderBottom: `1px solid ${T.border}`,
+              paddingBottom: 3,
+            }}
+          >
+            <span style={{ minWidth: 32 }}>PID</span>
+            <span style={{ minWidth: 125 }}>COMMAND</span>
+            <span style={{ minWidth: 36 }}>%CPU</span>
+            <span style={{ minWidth: 32 }}>MEM</span>
+            <span>STATE</span>
+          </div>
+          {PROJECTS.map((p) => (
+            <div key={p.pid} style={{ display: "flex", gap: 10, marginTop: 3 }}>
+              <span style={{ minWidth: 32, color: T.dim }}>{p.pid}</span>
+              <span style={{ minWidth: 125, color: T.bright }}>{p.name}</span>
+              <span style={{ minWidth: 36, color: p.cpu > 30 ? T.green : T.dim }}>
+                {p.cpu.toFixed(1)}
+              </span>
+              <span style={{ minWidth: 32, color: T.dim }}>{p.mem}</span>
+              <span
+                style={{
+                  color:
+                    p.state === "RUNNING" ? T.green : p.state === "SLEEPING" ? T.accent : T.amber,
+                  whiteSpace: "nowrap",
+                }}
+              >
+                {p.state}
+                <span style={{ color: T.dim }}> ({p.note})</span>
+              </span>
+            </div>
+          ))}
+        </div>
       </div>
     );
   }
